@@ -32,4 +32,4 @@ Each write-up covers the goal, the concept, what I did, what went wrong, what I 
 
 ## Contact
 
-GitHub: [diego-garcia-dev](https://github.com/diego-garcia-dev)
+GitHub: [diego-garcia-dev](https://github.com/DiegoRoldanGarcia)
